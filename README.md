@@ -1,5 +1,7 @@
 # ChromeBridge - Universal Browser Extension API Adapter
 
+> **Install note (2026-12-03):** the unscoped name on the public registry belongs to a different project. This repository is not published there. Use the GitHub install command below until the scoped package `@zkzwilliamzhou/chrome-bridge` is released.
+
 [![npm version](https://img.shields.io/npm/v/chrome-bridge.svg)](https://npmjs.org/package/chrome-bridge)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)](https://github.com/yourname/chrome-bridge/actions)
@@ -9,7 +11,7 @@ Write once, deploy everywhere. Cross-browser extension API adapter with automati
 ## 🚀 Quick Start
 
 ```bash
-npm install chrome-bridge
+npm installNone github:zkzWilliamzhou/chrome-bridge
 npx chrome-bridge init ./my-extension
 npx chrome-bridge build
 ```
@@ -72,7 +74,7 @@ jobs:
           node-version: '20'
       
       - name: Install ChromeBridge
-        run: npm install -g chrome-bridge
+        run: npm install -g github:zkzWilliamzhou/chrome-bridge
       
       - name: Build Extension
         run: chrome-bridge build --target ${{ matrix.browser }}
