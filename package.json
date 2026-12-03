@@ -1,14 +1,25 @@
 {
-  "name": "chrome-bridge",
+  "name": "@zkzwilliamzhou/chrome-bridge",
   "version": "0.1.0",
   "description": "Universal API adapter for cross-browser extensions. Write once, deploy everywhere.",
-  "keywords": ["browser-extension", "cross-browser", "api-adapter", "manifest-v3"],
+  "keywords": [
+    "browser-extension",
+    "cross-browser",
+    "api-adapter",
+    "manifest-v3"
+  ],
   "author": "ChromeBridge Contributors",
   "license": "MIT",
-  "bin": { "chrome-bridge": "./dist/index.js" },
+  "bin": {
+    "chrome-bridge": "./dist/index.js"
+  },
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
-  "files": ["dist", "README.md", "LICENSE"],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "tsc",
     "dev": "ts-node src/cli/index.ts",
@@ -27,7 +38,14 @@
     "@types/jest": "^29.5.0",
     "eslint": "^8.57.0"
   },
-  "engines": { "node": ">=18.0.0" },
-  "repository": { "type": "git", "url": "https://github.com/yourname/chrome-bridge.git" },
-  "bugs": { "url": "https://github.com/yourname/chrome-bridge/issues" }
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourname/chrome-bridge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourname/chrome-bridge/issues"
+  }
 }
