@@ -1,5 +1,5 @@
 {
-  "name": "@zkzwilliamzhou/chrome-bridge",
+  "name": "@zkz-william/chrome-bridge",
   "version": "0.1.0",
   "description": "Universal API adapter for cross-browser extensions. Write once, deploy everywhere.",
   "keywords": [
